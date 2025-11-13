@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Random Dog App</string>
+    <string name="toolbar_title">Random Dog</string>
+    <string name="label_get_dog">Obtener perro</string>
+    <string name="label_send_dog">Enviar datos</string>
+    <string name="content_description_dog_image">Imagen aleatoria de un perro</string>
+    <string name="status_ready">Listo para traer perritos</string>
+    <string name="status_loading">Buscando un perro aleatorio...</string>
+    <string name="status_error_response">Error al obtener perro (código %1$d)</string>
+    <string name="status_empty_body">Respuesta vacía del servidor</string>
+    <string name="status_invalid_image">La URL recibida no es una imagen válida</string>
+    <string name="status_image_loaded">¡Disfruta de tu nuevo amigo perruno!</string>
+    <string name="status_network_error">Error de red: %1$s</string>
+    <string name="status_post_sending">Enviando datos de ejemplo...</string>
+    <string name="status_post_success">Datos enviados correctamente (demo)</string>
+    <string name="status_post_error">Error al enviar datos (código %1$d)</string>
+    <string name="status_post_failure">Fallo al enviar datos: %1$s</string>
+    <string name="status_post_no_content">POST demo sin contenido en la respuesta</string>
+    <string name="toast_post_no_content">POST demo sin contenido</string>
+    <string name="status_post_not_supported">El servidor no acepta POST en este endpoint (esperado)</string>
+    <string name="toast_post_not_supported">Este endpoint solo es de ejemplo; la API devuelve 404 al POST.</string>
+    <string name="status_unknown">desconocido</string>
+</resources>

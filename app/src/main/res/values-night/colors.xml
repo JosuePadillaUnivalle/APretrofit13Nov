@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gradient_start">#FF0F2027</color>
+    <color name="gradient_end">#FF203A43</color>
+    <color name="card_background">#CC102027</color>
+    <color name="card_stroke">#4DFFFFFF</color>
+    <color name="text_on_background">#E6FFFFFF</color>
+    <color name="button_text">#FFFFFFFF</color>
+</resources>
+
